@@ -1,0 +1,179 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== BASE ===== */
+body {
+  background: linear-gradient(120deg, #74b9ff, #a29bfe);
+  color: #2d3436;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ===== HEADER ===== */
+header {
+  background: #0984e3;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+}
+
+/* ===== CARD ===== */
+.card {
+  background: #fff;
+  width: 95%;
+  max-width: 800px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  margin-bottom: 20px;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== FORM ===== */
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #dfe6e9;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.form button {
+  background-color: #6c5ce7;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.form button:hover {
+  background-color: #5a4bdc;
+}
+
+/* ===== LISTA DE ALUNOS ===== */
+#listaAlunos {
+  list-style: none;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+#listaAlunos li {
+  background: #f1f2f6;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+#listaAlunos li:hover {
+  background: #dfe6e9;
+  transform: translateX(4px);
+}
+
+/* ===== PAINEL DO ALUNO ===== */
+.painel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.oculto {
+  display: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+label {
+  font-weight: 600;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 15px 0;
+}
+
+/* ===== BOTÕES ===== */
+.botoes {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.btn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+  margin: 0 5px;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.verde { background: #00b894; }
+.verde:hover { background: #019874; }
+
+.vermelho { background: #d63031; }
+.vermelho:hover { background: #b12525; }
+
+/* ===== FOOTER ===== */
+footer {
+  background: #2d3436;
+  color: #dfe6e9;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 14px;
+}

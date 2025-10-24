@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema Tutor PEI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sistema Tutor PEI</h1>
+  </header>
+
+  <main class="container">
+    <section id="cadastroAluno" class="card">
+      <h2>Cadastro de Alunos</h2>
+      <div class="form">
+        <input type="text" id="nomeAluno" placeholder="Digite o nome do aluno">
+        <button id="addAluno">Adicionar</button>
+      </div>
+      <ul id="listaAlunos"></ul>
+    </section>
+
+    <section id="painelAluno" class="card oculto">
+      <h2 id="tituloAluno"></h2>
+
+      <div class="grid">
+        <label>Turma:</label>
+        <input type="text" id="turmaAluno">
+
+        <label>Nota:</label>
+        <input type="number" id="notaAluno">
+
+        <label>Frequência (%):</label>
+        <input type="number" id="frequenciaAluno">
+
+        <label>EP:</label>
+        <input type="text" id="epAluno">
+
+        <label>ES:</label>
+        <input type="text" id="esAluno">
+
+        <label>ET:</label>
+        <input type="text" id="etAluno">
+      </div>
+
+      <hr>
+
+      <div class="grid">
+        <label>Projeto de vida - Primeira opção:</label>
+        <input type="text" id="projeto1">
+
+        <label>Segunda opção - Clube Juvenil:</label>
+        <input type="text" id="projeto2">
+
+        <label>Engajamento Prova Paulista:</label>
+        <input type="text" id="engajamentoProva">
+
+        <label>Média do Engajamento Escolar:</label>
+        <input type="text" id="engajamentoEscolar">
+      </div>
+
+      <hr>
+
+      <label>Participa das ações escolares como:</label>
+      <select id="participacao">
+        <option value="">Selecione</option>
+        <option value="Líder de turma">Líder de turma</option>
+        <option value="Líder de clube">Líder de clube</option>
+        <option value="Gremista">Gremista</option>
+      </select>
+
+      <hr>
+
+      <div class="grid">
+        <label>Responsável:</label>
+        <input type="text" id="responsavel">
+
+        <label>Média 1º bim.:</label>
+        <input type="number" id="media1" step="0.01">
+
+        <label>Média 2º bim.:</label>
+        <input type="number" id="media2" step="0.01">
+
+        <label>Média 3º bim.:</label>
+        <input type="number" id="media3" step="0.01">
+
+        <label>Média 4º bim.:</label>
+        <input type="number" id="media4" step="0.01">
+      </div>
+
+      <hr>
+
+      <label>Pontos fortes:</label>
+      <textarea id="pontosFortes"></textarea>
+
+      <label>Pontos a melhorar:</label>
+      <textarea id="pontosMelhorar"></textarea>
+
+      <label>Meta do aluno:</label>
+      <textarea id="metaAluno"></textarea>
+
+      <div class="botoes">
+        <button id="salvarAluno" class="btn verde">Salvar</button>
+        <button id="voltar" class="btn vermelho">Voltar</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desenvolvido para o Programa PEI © 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
